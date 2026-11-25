@@ -12,6 +12,7 @@
   --accent: #18181b;
   --accent-text: #ffffff;
   --avatar-bg: #ffffff;
+  --3d-shade: #c8c8d0;
 }
 
 .dark {
@@ -26,6 +27,7 @@
   --accent: #fafafa;
   --accent-text: #09090b;
   --avatar-bg: #09090b;
+  --3d-shade: #000000;
 }
 
 * {
@@ -86,7 +88,35 @@ body {
   width: 100%;
 }
 
+.btn-3d {
+  box-shadow: 0 4px 0 var(--3d-shade), 0 6px 12px rgb(0 0 0 / 0.14);
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.btn-3d:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 var(--3d-shade), 0 10px 16px rgb(0 0 0 / 0.18);
+}
+
+.btn-3d:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--3d-shade), 0 2px 4px rgb(0 0 0 / 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-3d,
+  .btn-3d:hover,
+  .btn-3d:active {
+    transform: none;
+    transition: none;
+  }
+}
+
 @media print {
+  .btn-3d {
+    box-shadow: none;
+  }
+
   @page {
     size: A4;
     margin: 12mm;

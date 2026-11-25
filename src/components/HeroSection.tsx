@@ -33,10 +33,8 @@ function GetInTouchButton() {
         e.preventDefault();
         scrollToId("contact");
       }}
-      whileHover={{ y: -2 }}
-      whileTap={{ scale: 0.97 }}
       transition={{ type: "spring", stiffness: 400, damping: 25 }}
-      className="group relative inline-flex shrink-0 overflow-hidden rounded-full p-px focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--text-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg)]"
+      className="btn-3d group relative inline-flex shrink-0 overflow-hidden rounded-full p-px focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--text-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg)]"
     >
       <span
         aria-hidden

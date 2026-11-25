@@ -96,7 +96,7 @@ export default function CVPreciousPage() {
         <div className="flex justify-end mb-8 print:hidden">
           <button
             onClick={() => window.print()}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-neutral-300 bg-neutral-100 text-xs font-medium text-neutral-600 hover:text-neutral-900 hover:border-neutral-400 transition-colors"
+            className="btn-3d inline-flex items-center gap-2 px-4 py-2 rounded-full border border-neutral-300 bg-neutral-100 text-xs font-medium text-neutral-600 hover:text-neutral-900 hover:border-neutral-400 transition-colors"
           >
             <Printer className="w-3.5 h-3.5" />
             Download PDF
