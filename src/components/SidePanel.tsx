@@ -75,7 +75,7 @@ export function SidePanel() {
               <button
                 key={section}
                 onClick={() => scrollToSection(section)}
-                className="btn-3d flex items-center gap-2 group text-left rounded-full px-2 py-1"
+                className="btn-3d flex items-center gap-2 group text-left rounded-full px-2 py-1 dark:bg-[var(--bg-secondary)]/80 dark:backdrop-blur-xl"
               >
                 <div
                   className={`w-1.5 h-1.5 rounded-full transition-colors ${
