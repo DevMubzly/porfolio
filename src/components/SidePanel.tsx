@@ -75,16 +75,16 @@ export function SidePanel() {
               <button
                 key={section}
                 onClick={() => scrollToSection(section)}
-                className="btn-3d flex items-center gap-2 group text-left rounded-full px-2 py-1"
+                className="btn-3d flex items-center gap-2 group text-left rounded-full px-2 py-1 bg-zinc-950 text-white"
               >
                 <div
                   className={`w-1.5 h-1.5 rounded-full transition-colors ${
-                    isActive ? "bg-[var(--text-primary)]" : "bg-[var(--border-strong)] group-hover:bg-[var(--text-muted)]"
+                    isActive ? "bg-white" : "bg-zinc-600 group-hover:bg-zinc-400"
                   }`}
                 />
                 <span
                   className={`text-xs capitalize transition-colors ${
-                    isActive ? "text-[var(--text-primary)]" : "text-[var(--text-muted)] group-hover:text-[var(--text-secondary)]"
+                    isActive ? "text-white" : "text-zinc-400 group-hover:text-zinc-200"
                   }`}
                 >
                   {section}

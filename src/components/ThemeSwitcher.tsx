@@ -19,7 +19,7 @@ export function ThemeSwitcher() {
   return (
     <motion.button
       onClick={() => setTheme(isDark ? "light" : "dark")}
-      className="btn-3d relative w-9 h-9 rounded-full flex items-center justify-center border border-[var(--border)] bg-[var(--bg-secondary)] hover:border-[var(--border-strong)] cursor-pointer"
+      className="btn-3d relative w-9 h-9 rounded-full flex items-center justify-center border border-zinc-700 bg-zinc-900 text-white hover:border-zinc-500 cursor-pointer"
       aria-label="Toggle theme"
     >
       <motion.div
