@@ -31,7 +31,7 @@ export function Header() {
         return;
       }
 
-      scrollToId(id);
+      requestAnimationFrame(() => scrollToId(id));
     }
   };
 
