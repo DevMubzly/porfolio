@@ -15,7 +15,7 @@ const navItems = [
   { label: "CV", href: "/cv" },
 ];
 
-const pillLink = "relative px-1.5 sm:px-3 py-2 rounded-full whitespace-nowrap text-[11px] sm:text-xs font-medium text-neutral-400 hover:text-white transition-colors duration-200";
+const pillLink = "relative px-1.5 sm:px-3 py-2 rounded-full whitespace-nowrap text-[11px] sm:text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors duration-200";
 
 export function Header() {
   const router = useRouter();
@@ -64,10 +64,10 @@ export function Header() {
       transition={{ duration: 0.5, delay: 0.2 }}
       whileHover={{ y: -2 }}
       whileTap={{ y: 2 }}
-      className="btn-3d flex items-center p-1 rounded-full border border-zinc-800 bg-zinc-950 text-white max-w-full overflow-x-auto"
+      className="btn-3d flex items-center p-1 rounded-full border border-[var(--border)] bg-[var(--bg-secondary)]/80 backdrop-blur-xl max-w-full overflow-x-auto"
     >
       {navItems.map((navItem) => renderItem(navItem, pillLink))}
-      <div className="w-px h-5 bg-zinc-700 mx-1 flex-shrink-0" />
+      <div className="w-px h-5 bg-[var(--border)] mx-1 flex-shrink-0" />
       <div className="flex-shrink-0">
         <ThemeSwitcher />
       </div>
