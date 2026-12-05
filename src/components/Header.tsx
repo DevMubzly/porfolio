@@ -64,7 +64,7 @@ export function Header() {
       transition={{ duration: 0.5, delay: 0.2 }}
       whileHover={{ y: -2 }}
       whileTap={{ y: 2 }}
-      className="btn-3d flex items-center p-1 rounded-full border border-[var(--border)] bg-[var(--bg-secondary)]/80 backdrop-blur-xl max-w-full overflow-x-auto"
+      className="btn-3d flex items-center p-1 rounded-full border border-[var(--border)] dark:border-transparent bg-[var(--bg-secondary)]/80 backdrop-blur-xl max-w-full overflow-x-auto"
     >
       {navItems.map((navItem) => renderItem(navItem, pillLink))}
       <div className="w-px h-5 bg-[var(--border)] mx-1 flex-shrink-0" />
