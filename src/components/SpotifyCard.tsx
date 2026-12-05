@@ -44,7 +44,7 @@ export function SpotifyCard() {
 
   if (loading) {
     return (
-      <div className="@container flex w-full items-center gap-3 rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-tertiary)] p-3 @[260px]:gap-4 @[260px]:p-4">
+      <div className="@container flex w-full items-center gap-3 rounded-2xl bg-[var(--bg-tertiary)] p-3 @[260px]:gap-4 @[260px]:p-4">
         <div className="h-10 w-10 flex-shrink-0 animate-pulse rounded-lg bg-[var(--bg-tertiary)] @[260px]:h-14 @[260px]:w-14" />
         <div className="min-w-0 flex-1 space-y-2">
           <div className="h-2.5 w-16 animate-pulse rounded bg-[var(--bg-tertiary)]" />
@@ -63,7 +63,7 @@ export function SpotifyCard() {
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="group @container flex w-full items-center gap-3 rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-tertiary)] p-3 transition-colors @[260px]:gap-4 @[260px]:p-4"
+      className="group @container flex w-full items-center gap-3 rounded-2xl bg-[var(--bg-tertiary)] p-3 transition-colors @[260px]:gap-4 @[260px]:p-4"
       whileHover={{ scale: 1.01 }}
       whileTap={{ scale: 0.99 }}
     >
